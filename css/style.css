@@ -296,6 +296,7 @@ figure.source-card figcaption a { font-weight: 600; }
   display: flex;
   gap: 20px;
   flex-wrap: wrap;
+  align-items: flex-start;
 }
 
 .figure-row figure.source-card { flex: 1 1 320px; }
